@@ -14,40 +14,35 @@
 <body>
     <nav class="navbar navbar-expand-lg  ">
   <div class="container-fluid">
-    
-    <div class="container d-flex justify-content-between">
-      <div class="my-left-nav d-flex">
-            <a class="navbar-brand" href="#" id="must"> <i class="fa-solid fa-gamepad" style="color: rgb(71, 255, 0);"></i>  GameArena </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#1">OUR GAMES</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#2">What We Do</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#3">Our Team</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#4">Contact Us</a>
-        </li>
-
+    <div class="container nav-row">
+      <a class="navbar-brand" href="#" id="must"> <i class="fa-solid fa-gamepad" style="color: rgb(71, 255, 0);"></i>  GameArena </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#1">OUR GAMES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#2">What We Do</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#3">Our Team</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#4">Contact Us</a>
+          </li>
+        </ul>
       </div>
-    </div>
-
-    <div class="my-right-nav">
-      <i class="fa-regular fa-bell"></i>
-      <i class="fa-regular fa-message"></i>
-      <button>sign in</button>
-    </div>
-        
+      <div class="my-right-nav">
+        <i class="fa-regular fa-bell"></i>
+        <i class="fa-regular fa-message"></i>
+        <button type="button">sign in</button>
+      </div>
     </div>
   </div>
 </nav>
@@ -272,8 +267,8 @@
     </div>
     <div class="container-fluid">
       <div class="row">
-        <div class="col-12 col-md-6 ">
-          <div class="d-flex col-12 col-md-6" >
+        <div class="col-12 team-col">
+          <div class="d-flex team-row">
                           <div class="container mt-5">
              <div class="card player-card position-relative overflow-hidden border-0 rounded-4">
 
@@ -352,7 +347,7 @@
             </div>
 
           </div>
-          <div class="d-flex col-12 col-md-6"">
+          <div class="d-flex team-row">
               
             <div class="container mt-5">
              <div class="card player-card position-relative overflow-hidden border-0 rounded-4">
@@ -523,58 +518,58 @@
 
 <footer class="main-footer">
   <div class="container-fluid">
-      <div class="row">
-        <div class="col-12 col md-6 ">
-          <div class="container d-flex justify-content-around  ">
-                        <div class="footer1 "> 
-            <h3><i class="fa-solid fa-gamepad"></i> GameArena</h3>
-          <p>The ultimate destination for <br>competitive gaming, <br>esports tournaments, and gaming community.</p>
-          <div> <i class="fa-brands fa-x-twitter"></i>
-          <i class="fa-brands fa-facebook"></i>
-          <i class="fa-brands fa-instagram"></i>
-          <i class="fa-brands fa-youtube"></i>
-          <i class="fa-brands fa-twitch"></i>
-          </div>
-        </div>
-        <div class="footer2 d-flex flex-column">
-          <h2>Games</h2>
-          <a href="">VALORANT</a>
-          <a href="">League of Legends</a>
-          <a href="">CS:GO </a>
-          <a href="">Dota 2</a>
-          <a href="">Apex Legends</a>
-        </div>
-        <div class="footer2 d-flex flex-column">
-          <h2>Tournaments</h2>
-          <a href="">Upcoming Events</a>
-          <a href="">Live Matches</a>
-          <a href="">Results </a>
-          <a href="">Rankings</a>
-          <a href="">Schedule</a>
-        </div>
-        <div class="footer2 d-flex flex-column">
-          <h2>Support</h2>
-          <a href="">Help Center</a>
-          <a href="">Contact Us</a>
-          <a href="">Bug Reports </a>
-          <a href="">Feature Requests</a>
-          <a href="">Community Guidelines</a>
-        </div>
-          </div>
-            <div class="d-flex justify-content-between border-top mb-4 mt-5 last-footer">
-              <p>© 2025 GameArena. All rights reserved.</p>
-              <div class="d-flex ms-5">
-                <a href="">Privacy Policy</a>
-                <a href="">Terms of Service</a>
-                <a href="">Cookie Policy</a>
+    <div class="row">
+      <div class="col-12">
+        <div class="container">
+          <div class="footer-cols">
+            <div class="footer1">
+              <h3><i class="fa-solid fa-gamepad"></i> GameArena</h3>
+              <p>The ultimate destination for competitive gaming, esports tournaments, and gaming community.</p>
+              <div class="footer-social">
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-twitch"></i>
               </div>
             </div>
+            <div class="footer2 d-flex flex-column">
+              <h2>Games</h2>
+              <a href="">VALORANT</a>
+              <a href="">League of Legends</a>
+              <a href="">CS:GO </a>
+              <a href="">Dota 2</a>
+              <a href="">Apex Legends</a>
+            </div>
+            <div class="footer2 d-flex flex-column">
+              <h2>Tournaments</h2>
+              <a href="">Upcoming Events</a>
+              <a href="">Live Matches</a>
+              <a href="">Results </a>
+              <a href="">Rankings</a>
+              <a href="">Schedule</a>
+            </div>
+            <div class="footer2 d-flex flex-column">
+              <h2>Support</h2>
+              <a href="">Help Center</a>
+              <a href="">Contact Us</a>
+              <a href="">Bug Reports </a>
+              <a href="">Feature Requests</a>
+              <a href="">Community Guidelines</a>
+            </div>
+          </div>
+          <div class="last-footer">
+            <p>&copy; 2025 GameArena. All rights reserved.</p>
+            <div class="d-flex last-footer-links">
+              <a href="">Privacy Policy</a>
+              <a href="">Terms of Service</a>
+              <a href="">Cookie Policy</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  
-
-
+  </div>
 </footer>
 
 
@@ -597,4 +592,3 @@
     <script src="./js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
-
